@@ -1,0 +1,115 @@
+[
+    {
+        "codigo": "PED20260407214711",
+        "cliente_id": 1,
+        "cliente_logado": true,
+        "cliente": {
+            "nome": "alexandre",
+            "telefone": "65992902275",
+            "email": "alvesalexandrelima01@gmail.com",
+            "cep": "78460-042",
+            "endereco": "Avenida Tocantins",
+            "numero": "230",
+            "bairro": "Centro",
+            "cidade": "Lucas do Rio Verde",
+            "estado": "MT",
+            "complemento": ""
+        },
+        "pagamento": "pix",
+        "itens": [
+            {
+                "id": 2,
+                "nome": "Blusa Premium",
+                "preco": "129,90",
+                "imagem": "\/assets\/img\/produtos\/produto_1775562177_6746.jpg",
+                "quantidade": 1
+            },
+            {
+                "id": 1,
+                "nome": "Vestido Midi Elegante",
+                "preco": "189,90",
+                "imagem": "\/assets\/img\/produtos\/produto_1775562020_1035.jpg",
+                "quantidade": 1
+            },
+            {
+                "id": 3,
+                "nome": "Conjunto Alfaiataria",
+                "preco": "249,90",
+                "imagem": "\/assets\/img\/produtos\/produto_1775562227_7092.jpg",
+                "quantidade": 1
+            }
+        ],
+        "frete": {
+            "valor": 0,
+            "tipo": "Frete grátis (Lucas do Rio Verde)"
+        },
+        "total": 569.7,
+        "status": "Recebido",
+        "criado_em": "2026-04-07 21:47:11"
+    },
+    {
+        "id": 1,
+        "codigo": "PED00001",
+        "cliente": "alexandre",
+        "email": "alves@gmail.com",
+        "telefone": "65992902275",
+        "cpf": "07456537151",
+        "cep": "78460042",
+        "endereco": "Avenida Tocantins",
+        "numero": "230",
+        "bairro": "Centro",
+        "cidade": "Lucas do Rio Verde",
+        "estado": "MT",
+        "complemento": "",
+        "pagamento": "pix",
+        "observacoes": "",
+        "status": "novo",
+        "data": "12\/04\/2026 03:35",
+        "itens": [
+            {
+                "id": 1,
+                "nome": "Vestido Midi Elegante",
+                "imagem": "\/assets\/img\/produtos\/produto_1775859423_9140.jpg",
+                "categoria": "Vestidos",
+                "preco": "1899,09",
+                "preco_original": "1899,09",
+                "promocao_ativa": false,
+                "quantidade": 1,
+                "cor": "Bege",
+                "tamanho": "M"
+            },
+            {
+                "id": 3,
+                "nome": "Conjunto Alfaiataria",
+                "imagem": "\/assets\/img\/produtos\/conjunto-alfaiataria.jpg",
+                "categoria": "Conjuntos",
+                "preco": "249,90",
+                "preco_original": "249,90",
+                "promocao_ativa": false,
+                "quantidade": 1,
+                "cor": "Preto",
+                "tamanho": "G"
+            },
+            {
+                "id": 2,
+                "nome": "Blusa Premium",
+                "imagem": "\/assets\/img\/produtos\/blusa-premium.jpg",
+                "categoria": "Blusas",
+                "preco": "129,90",
+                "preco_original": "129,90",
+                "promocao_ativa": false,
+                "quantidade": 1,
+                "cor": "Preto",
+                "tamanho": "M"
+            }
+        ],
+        "frete": {
+            "empresa": "Entrega local",
+            "servico": "Frete grátis",
+            "prazo": "Entrega local",
+            "valor": "0,00"
+        },
+        "subtotal": "2.278,89",
+        "total": "2.278,89"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "titulo": "Elegância que se veste",
+        "subtitulo": "",
+        "imagem": "\/assets\/img\/banners\/banner_1775847113_9284.jpg",
+        "botao_texto": "Ver coleção",
+        "botao_link": "\/catalogo.php",
+        "ordem": 1,
+        "ativo": true
+    },
+    {
+        "id": 2,
+        "titulo": "Novidades da semana",
+        "texto": "Descubra as novas peças da boutique e monte looks incríveis.",
+        "botao_texto": "Ver novidades",
+        "botao_link": "\/catalogo.php",
+        "imagem": "\/assets\/img\/banners\/banner2.jpg",
+        "ativo": true,
+        "ordem": 2
+    },
+    {
+        "id": 3,
+        "titulo": "Compre com condições especiais",
+        "texto": "Pague em até 6x sem juros e aproveite nossos destaques.",
+        "botao_texto": "Comprar agora",
+        "botao_link": "\/catalogo.php",
+        "imagem": "\/assets\/img\/banners\/banner3.jpg",
+        "ativo": true,
+        "ordem": 3
+    }
+]

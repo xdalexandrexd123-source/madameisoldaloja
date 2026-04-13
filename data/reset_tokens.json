@@ -1,0 +1,20 @@
+[
+    {
+        "email": "alvesalexandrelima01@gmail.com",
+        "token": "3eaa8a5291caa183e76d7b9d47ce4b450a0017ded698a0745f9111b619aab38f",
+        "expira_em": "2026-04-09 16:34:01",
+        "usado": false
+    },
+    {
+        "email": "alvesalexandrelima01@gmail.com",
+        "token": "39d94662ebba09c39c5096409a3f70411df12890b6a2acee736ce25dd7266aef",
+        "expira_em": "2026-04-09 17:56:09",
+        "usado": false
+    },
+    {
+        "email": "alvesalexandrelima01@gmail.com",
+        "token": "4e8dc7afda5c860b651327a208daf4674fdc3b0b8a6408e29316f7f5ac4b37e5",
+        "expira_em": "2026-04-09 18:06:21",
+        "usado": true
+    }
+]
